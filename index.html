@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="hy">
+
+<head>
+  <meta charset="UTF-8">
+  <title>Եղանակի Տեսություն</title>
+  <script src="script.js"></script>
+  <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+  <div class="bg-element"> </div>
+  <div class="bg-element"></div>
+  <div class="bg-element"></div>
+
+  <div class="weather-container">
+    <div class="header">
+      <h1>🌤️ Եղանակի Տեսություն</h1>
+      <p>Իմացեք ձեր քաղաքի եղանակային պայմանները</p>
+    </div>
+
+    <div class="search-section">
+      <div class="search-container">
+        <input type="text" id="cityInput" class="search-input"
+          placeholder="Մուտքագրեք քաղաքը (օր․ Yerevan, London, Paris)" onkeypress="handleKeyPress(event)">
+      </div>
+      <button class="search-btn" onclick="getWeather()">
+        🔍 Տեսնել Եղանակը
+      </button>
+    </div>
+
+    <div id="result"></div>
+
+
+  </div>
+
+</body>
+
+</html>
